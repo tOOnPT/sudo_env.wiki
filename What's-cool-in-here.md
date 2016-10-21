@@ -30,13 +30,15 @@ Let me give you a small check list with the main cool stuff so you can have a #c
  * The main stuff around vim are the plugin. Having installed these you will have a nice vim to work
  * Good coloring on the code and even nice coloring about parentheses. This can be handy with languages like Clojure
  * There is the `PluginInstall` command so you install all of them, use `:q` to close it
- * You can have a file system tree entering the command `:NERDTree`, use `:q` to close it
+ * You can have a file system tree entering the command `:NERDTree` (or use `Ctrl+n`), use `:q` to close it
  * There's too one plugin to check your code sintax and one for completition
  * Vim has two modes, pressing `i` and its the `insert mode` and press `v` setting you on the `visual` mode
   * to exit from both modes use the `esq` key
  * Use the `insert` mode to type your text, code
  * And use the `visual` mode to use the ( copy or cut )  and paste feature
  * To use this cut/copy and paste feature first enter the `visual` mode. Then press `v` and select what you want. Next press `y` to copy or `c` to cut. Next put the cursor where you want to past and on the same mode press `p`
+ * You can use `Ctrl +` the keys: `h`,`j`,`k`,`l` to move around vim and tmux windows
+ * For search for files on vim using `Ctrl + p` and entering the file name, or search for some keyword using the command `:Ag <keyword>`. Both of these commands are very usefull.
 
 * About `Git` stuff
  * On the `.gitconfig` file there is setup what's the external tool to use when `diff` or `merge` and some others configs for git but for me the main cool stuff is about setting `alias` for git commands. So, instead of writting:
